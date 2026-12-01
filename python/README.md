@@ -3,7 +3,7 @@
 A thesaurus of about 100,000 English words and phrases, inside the package. Nothing is downloaded.
 
 ```sh
-pip install "git+https://github.com/michaeldouma/linguabase#subdirectory=python"
+pip install linguabase
 ```
 
 ```python
@@ -35,7 +35,7 @@ lb.load("related-words-deep.txt.gz")   # the 100,000, up to 100 related words ea
 Opposites, senses, word families, definitions, clues and scores are in the Linguabase tables, which live on Hugging Face, Zenodo and Kaggle. With the `tables` option, each table is fetched from Hugging Face the first time a function needs it and kept in `~/.cache/linguabase`:
 
 ```sh
-pip install "linguabase[tables] @ git+https://github.com/michaeldouma/linguabase#subdirectory=python"
+pip install "linguabase[tables]"
 ```
 
 ```python
