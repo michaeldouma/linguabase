@@ -1,0 +1,56 @@
+word	iconability	game_suitability	morph_type	kid_appropriate	kid_familiar	cultural_scope	americana	time_stability	sensitivity	concreteness	register	domain_specificity	emotional_valence	geographic_english	pop_culture	religiosity	content_rating
+elephant	0.8453	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+bridge	0.737	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+crane	0.4959	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+hammer	0.9759	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+mother	0.4042	7	simple	5	5	5	5	5	5	5	3	5	5	5	5	5	G
+key	0.8458	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+honey	0.5826	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+dog	0.9949	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+cat	0.9854	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+river	0.6102	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+music	0.6428	7	simple	5	5	5	5	5	5	3	3	5	4	5	3	5	G
+sugar	0.5426	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+peace	0.571	7	simple	5	5	5	5	5	5	2	3	5	5	5	5	4	G
+remind	0.1281	7	simple	5	5	5	5	5	5	3	3	5	3	5	5	5	G
+alarm	0.6689	7	simple	5	5	5	5	5	5	4	3	5	2	5	5	5	G
+shiver	0.0808	7	simple	5	5	5	5	5	5	4	3	5	3	5	5	5	G
+calendar	0.8577	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+forgive	0.0475	7	simple	5	5	5	5	5	5	2	3	5	4	5	5	3	G
+moment	0.0	7	simple	5	5	5	5	5	5	2	3	5	3	5	5	5	G
+anniversary	0.1092	7	derived	5	5	5	5	5	5	3	3	5	4	5	5	5	G
+cloud	0.8598	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+garden	0.757	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+mirror	0.7405	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+piano	0.7151	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+thunder	0.4189	7	simple	5	5	5	5	5	5	4	3	5	3	5	5	5	G
+whisper	0.2601	7	simple	5	5	5	5	5	5	4	3	5	3	5	5	5	G
+anchor	0.9395	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+candle	0.9682	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+compass	0.7864	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+harvest	0.3985	7	simple	5	5	5	5	5	5	4	3	5	4	5	5	5	G
+island	0.7213	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+journey	0.2842	7	simple	5	5	5	5	5	5	3	3	5	4	5	4	5	G
+lantern	0.6524	7	simple	5	5	5	5	5	5	5	3	5	3	5	4	5	G
+meadow	0.1685	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+orchard	0.2968	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+puzzle	0.6586	7	simple	5	5	5	5	5	5	4	3	5	4	5	5	5	G
+quilt	0.3749	7	simple	5	5	5	4	5	5	5	3	5	4	5	5	5	G
+rainbow	0.8386	7	fused compound	5	5	5	5	5	5	5	3	5	5	5	5	5	G
+saddle	0.5433	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+telescope	0.8149	7	derived	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+umbrella	0.9936	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+village	0.3922	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+window	0.862	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+yarn	0.7078	7	simple	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+zebra	0.8008	7	simple	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+night sky	0.5382	7	multi-word	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+boiling water	0.4888	4	multi-word	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+comfort food	0.1669	7	multi-word	5	5	4	4	5	5	4	3	5	5	5	5	5	G
+road trip	0.186	7	multi-word	5	5	4	3	5	5	4	2	5	4	5	4	5	G
+rain check	0.0	6	multi-word	5	4	4	3	5	5	3	3	5	3	4	5	5	G
+ice cream	0.837	7	multi-word	5	5	5	5	5	5	5	3	5	5	5	5	5	G
+high school	0.1288	7	multi-word	5	5	4	3	5	5	4	3	5	3	4	4	5	G
+post office	0.332	7	multi-word	5	5	5	5	5	5	5	3	5	3	5	5	5	G
+living room	0.1768	7	multi-word	5	5	5	5	5	5	5	3	5	4	5	5	5	G
+thank you	0.0411	7	multi-word	5	5	5	5	5	5	2	3	5	5	5	5	5	G

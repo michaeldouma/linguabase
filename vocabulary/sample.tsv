@@ -1,0 +1,256 @@
+word	familiarity_score	familiarity_rank	in_core	core_rank	is_mwe	n_chars	n_words
+elephant	0.999173	1461	true	1261	false	8	1
+bridge	0.990922	16121	true	9984	false	6	1
+crane	0.996434	6300	true	5183	false	5	1
+hammer	0.999024	1723	true	1412	false	6	1
+mother	0.999519	849	true	761	false	6	1
+key	0.999637	642	true	563	false	3	1
+honey	0.999262	1304	true	1112	false	5	1
+dog	0.999941	106	true	99	false	3	1
+cat	0.997465	4477	true	3379	false	3	1
+river	0.999712	510	true	457	false	5	1
+music	0.999866	238	true	201	false	5	1
+sugar	0.999338	1169	true	986	false	5	1
+peace	0.999354	1141	true	949	false	5	1
+remind	0.999561	776	true	821	false	6	1
+alarm	0.999644	630	true	551	false	5	1
+shiver	0.997776	3928	true	3775	false	6	1
+calendar	0.998661	2365	true	1918	false	8	1
+forgive	0.997478	4453	true	3955	false	7	1
+moment	0.99961	689	true	656	false	6	1
+anniversary	0.997253	4851	true	4294	false	11	1
+cloud	0.999554	788	true	672	false	5	1
+garden	0.99938	1095	true	915	false	6	1
+mirror	0.999574	753	true	690	false	6	1
+piano	0.998752	2205	true	1830	false	5	1
+thunder	0.99925	1324	true	1168	false	7	1
+whisper	0.999777	394	true	351	false	7	1
+anchor	0.993213	12020	true	7882	false	6	1
+candle	0.99161	14887	true	9982	false	6	1
+compass	0.993335	11800	true	7494	false	7	1
+harvest	0.973338	48414	true	25603	false	7	1
+island	0.984641	27432	true	16340	false	6	1
+journey	0.99805	3445	true	3014	false	7	1
+lantern	0.970648	53520	true	31435	false	7	1
+meadow	0.984914	26942	true	18931	false	6	1
+orchard	0.986167	24668	true	16995	false	7	1
+puzzle	0.997385	4619	true	3734	false	6	1
+quilt	0.99339	11703	true	9249	false	5	1
+rainbow	0.992762	12825	true	8276	false	7	1
+saddle	0.990779	16377	true	10728	false	6	1
+telescope	0.985853	25237	true	15375	false	9	1
+umbrella	0.999215	1386	true	1170	false	8	1
+village	0.986909	23333	true	14795	false	7	1
+window	0.999917	148	true	131	false	6	1
+yarn	0.991662	14795	true	9839	false	4	1
+zebra	0.991487	15108	true	10446	false	5	1
+night sky	0.996802	5648	true	5242	true	9	2
+boiling water	0.997497	4421	true	12479	true	13	2
+comfort food	0.976525	42411	true	25152	true	12	2
+road trip	0.965964	62443	true	32059	true	9	2
+rain check	0.993953	10702	true	9279	true	10	2
+ice cream	0.997711	4043	true	2908	true	9	2
+high school	0.998628	2424	true	2080	true	11	2
+post office	0.996548	6098	true	5274	true	11	2
+living room	0.999426	1014	true	955	true	11	2
+thank you	0.947796	98386	true	49109	true	9	2
+the	1.0	1	true	1	false	3	1
+and	0.999999	2	true	2	false	3	1
+to	0.999999	3	true	3	false	2	1
+you	0.999998	4	true	4	false	3	1
+of	0.999998	5	true	5	false	2	1
+be	0.999997	6	true	6	false	2	1
+up	0.999997	7	true	7	false	2	1
+no	0.999996	8	true	8	false	2	1
+not	0.999995	9	true	9	false	3	1
+that	0.999995	10	true	10	false	4	1
+for	0.999994	11	true	11	false	3	1
+we	0.999994	12	true	12	false	2	1
+with	0.999993	13	true	13	false	4	1
+she	0.999993	14	true	14	false	3	1
+yes	0.999992	15	true	15	false	3	1
+was	0.999992	16	true	16	false	3	1
+have	0.999991	17	true	17	false	4	1
+one	0.99999	18	true	18	false	3	1
+what	0.99999	19	true	19	false	4	1
+they	0.999989	20	true	20	false	4	1
+from	0.999989	21	true	21	false	4	1
+her	0.999988	22	true	22	false	3	1
+had	0.999988	23	true	23	false	3	1
+now	0.999987	24	true	24	false	3	1
+when	0.999986	25	true	25	false	4	1
+your	0.999986	26	true	26	false	4	1
+who	0.999985	27	true	27	false	3	1
+here	0.999985	28	true	28	false	4	1
+like	0.999984	29	true	29	false	4	1
+them	0.999984	30	true	30	false	4	1
+us	0.999983	31	true	31	false	2	1
+some	0.999982	32	true	32	false	4	1
+day	0.999982	33	true	33	false	3	1
+come	0.999981	34	true	34	false	4	1
+big	0.999981	35	true	35	false	3	1
+don't	0.99998	36	true	36	false	5	1
+but	0.99998	37	true	37	false	3	1
+know	0.999979	38	true	38	false	4	1
+you're	0.999978	39	true	64	false	6	1
+can't	0.999978	40	true	40	false	5	1
+would	0.999977	41	true	41	false	5	1
+his	0.999977	42	true	42	false	3	1
+did	0.999976	43	true	46	false	3	1
+how are you	0.999976	44	true	47	true	11	3
+back	0.999975	45	true	39	false	4	1
+me	0.999975	46	true	43	false	2	1
+which	0.999974	47	true	52	false	5	1
+off	0.999973	48	true	44	false	3	1
+see	0.999973	49	true	45	false	3	1
+their	0.999972	50	true	58	false	5	1
+could	0.999972	51	true	53	false	5	1
+man	0.999971	52	true	48	false	3	1
+run	0.999971	53	true	49	false	3	1
+want	0.99997	54	true	50	false	4	1
+old	0.999969	55	true	51	false	3	1
+home	0.999969	56	true	54	false	4	1
+bad	0.999968	57	true	55	false	3	1
+or	0.999968	58	true	65	false	2	1
+give	0.999967	59	true	56	false	4	1
+about	0.999967	60	true	59	false	5	1
+eat	0.999966	61	true	57	false	3	1
+very	0.999965	62	true	69	false	4	1
+yeah	0.999965	63	true	66	false	4	1
+four	0.999964	64	true	60	false	4	1
+okay	0.999964	65	true	61	false	4	1
+bed	0.999963	66	true	62	false	3	1
+sun	0.999963	67	true	67	false	3	1
+I love you	0.999962	68	true	63	true	10	3
+find	0.999961	69	true	68	false	4	1
+should	0.999961	70	true	70	false	6	1
+these	0.99996	71	true	83	false	5	1
+every	0.99996	72	true	71	false	5	1
+I	0.999959	73	true	75	false	1	1
+those	0.999959	74	true	91	false	5	1
+two	0.999958	75	true	72	false	3	1
+never	0.999958	76	true	73	false	5	1
+they're	0.999957	77	true	133	false	7	1
+won't	0.999956	78	true	104	false	5	1
+help	0.999956	79	true	74	false	4	1
+good morning	0.999955	80	true	76	true	12	2
+ten	0.999955	81	true	77	false	3	1
+something	0.999954	82	true	85	false	9	1
+need	0.999954	83	true	78	false	4	1
+really	0.999953	84	true	86	false	6	1
+many	0.999952	85	true	79	false	4	1
+didn't	0.999952	86	true	124	false	6	1
+most	0.999951	87	true	84	false	4	1
+hear	0.999951	88	true	80	false	4	1
+sometimes	0.99995	89	true	88	false	9	1
+thing	0.99995	90	true	92	false	5	1
+small	0.999949	91	true	81	false	5	1
+he's	0.999948	92	true	157	false	4	1
+of course	0.999948	93	true	105	true	9	2
+food	0.999947	94	true	82	false	4	1
+we're	0.999947	95	true	151	false	5	1
+today	0.999946	96	true	89	false	5	1
+then	0.999946	97	true	111	false	4	1
+always	0.999945	98	true	90	false	6	1
+sure	0.999944	99	true	93	false	4	1
+time	0.999944	100	true	87	false	4	1
+boy	0.999943	101	true	94	false	3	1
+will	0.999943	102	true	97	false	4	1
+think	0.999942	103	true	95	false	5	1
+went	0.999942	104	true	125	false	4	1
+ball	0.999941	105	true	98	false	4	1
+also	0.99994	107	true	115	false	4	1
+while	0.999939	108	true	116	false	5	1
+sad	0.999939	109	true	96	false	3	1
+buy	0.999938	110	true	112	false	3	1
+love	0.999938	111	true	100	false	4	1
+rain	0.999937	112	true	101	false	4	1
+going to	0.999937	113	true	235	true	8	2
+there is	0.999936	114	true	703	true	8	2
+isn't	0.999935	115	true	158	false	5	1
+father	0.999935	116	true	102	false	6	1
+people	0.999934	117	true	106	false	6	1
+world	0.999934	118	true	107	false	5	1
+each	0.999933	119	true	139	false	4	1
+blue	0.999933	120	true	103	false	4	1
+told	0.999932	121	true	126	false	4	1
+movies	0.999931	122	true	108	false	6	1
+half	0.999931	123	true	113	false	4	1
+light	0.99993	124	true	109	false	5	1
+once	0.99993	125	true	117	false	4	1
+happy	0.999929	126	true	110	false	5	1
+looking	0.999929	127	true	140	false	7	1
+says	0.999928	128	true	159	false	4	1
+night	0.999927	129	true	114	false	5	1
+a lot	0.999927	130	true	173	true	5	2
+jump	0.999926	131	true	118	false	4	1
+gave	0.999926	132	true	134	false	4	1
+move	0.999925	133	true	119	false	4	1
+hat	0.999925	134	true	120	false	3	1
+looked	0.999924	135	true	176	false	6	1
+same	0.999924	136	true	121	false	4	1
+everyone	0.999923	137	true	127	false	8	1
+there's	0.999922	138	true	236	false	7	1
+doing	0.999922	139	true	177	false	5	1
+together	0.999921	140	true	122	false	8	1
+late	0.999921	141	true	123	false	4	1
+without	0.99992	142	true	128	false	7	1
+maybe	0.99992	143	true	129	false	5	1
+I know	0.999919	144	true	254	true	6	2
+between	0.999918	145	true	141	false	7	1
+hit	0.999918	146	true	130	false	3	1
+might	0.999917	147	true	135	false	5	1
+turn	0.999916	149	true	132	false	4	1
+Sunday	0.999916	150	true	142	false	6	1
+to be	0.999915	151	true	178	true	5	2
+goodbye	0.999914	152	true	136	false	7	1
+everything	0.999914	153	true	143	false	10	1
+yourself	0.999913	154	true	160	false	8	1
+until	0.999913	155	true	161	false	5	1
+there are	0.999912	156	true	1247	true	9	2
+yesterday	0.999912	157	true	153	false	9	1
+knew	0.999911	158	true	179	false	4	1
+war	0.99991	159	true	137	false	3	1
+life	0.99991	160	true	144	false	4	1
+used	0.999909	161	true	154	false	4	1
+house	0.999909	162	true	138	false	5	1
+come on	0.999908	163	true	148	true	7	2
+can	0.999908	164	true	146	false	3	1
+tomorrow	0.999907	165	true	155	false	8	1
+how are you doing	0.999907	166	true	336	true	17	4
+wasn't	0.999906	167	true	270	false	6	1
+because	0.999905	168	true	162	false	7	1
+thanks	0.999905	169	true	147	false	6	1
+cannot	0.999904	170	true	225	false	6	1
+Friday	0.999904	171	true	212	false	6	1
+happy birthday	0.999903	172	true	156	true	14	2
+let's	0.999903	173	true	192	false	5	1
+go home	0.999902	174	true	193	true	7	2
+break	0.999901	175	true	145	false	5	1
+doesn't	0.999901	176	true	253	false	7	1
+good night	0.9999	177	true	180	true	10	2
+walked	0.9999	178	true	187	false	6	1
+cow	0.999899	179	true	149	false	3	1
+sing	0.999899	180	true	152	false	4	1
+answer	0.999898	181	true	163	false	6	1
+right now	0.999897	182	true	226	true	9	2
+brother	0.999897	183	true	164	false	7	1
+playing	0.999896	184	true	165	false	7	1
+already	0.999896	185	true	200	false	7	1
+clothes	0.999895	186	true	150	false	7	1
+inside	0.999895	187	true	166	false	6	1
+wouldn't	0.999894	188	true	242	false	8	1
+anyone	0.999893	189	true	203	false	6	1
+probably	0.999893	190	true	188	false	8	1
+don't worry	0.999892	191	true	237	true	11	2
+shoe	0.999892	192	true	167	false	4	1
+everybody	0.999891	193	true	191	false	9	1
+store	0.999891	194	true	168	false	5	1
+sleep	0.99989	195	true	169	false	5	1
+though	0.99989	196	true	213	false	6	1
+tonight	0.999889	197	true	194	false	7	1
+tired	0.999888	198	true	170	false	5	1
+speak	0.999888	199	true	171	false	5	1
+pain	0.999887	200	true	172	false	4	1
+listen	0.999887	201	true	174	false	6	1
+no one	0.999886	202	true	302	true	6	2

@@ -1,0 +1,292 @@
+word	axis	opposites
+elephant	POWER/STRENGTH	weakling:5 | wimp:5 | lightweight:4 | pushover:4 | featherweight:4 | mouse:4 | lamb:4 | kitten:3 | nonentity:3
+elephant	MEMORABILITY/FORGETTABILITY (idiomatic)	goldfish:5 | amnesiac:4 | scatterbrain:3
+elephant	US POLITICAL SYMBOLISM	donkey:7 | Democrat:6 | Democratic Party:5
+elephant	political symbolism (US)	donkey:7 | Democrat:6 | jackass:5 | mule:4
+bridge	CONNECTION VS. SEPARATION	divide:7 | gap:7 | barrier:6 | chasm:6 | disconnect:6 | separate:7 | gulf:5 | rift:5 | split:6 | sever:6 | breach:5 | rupture:5 | disjoin:5 | sunder:5 | cleave:5 | detach:5 | dissever:5 | disunite:5 | partition:4 | schism:5 | unlink:4 | widen:4 | estrangement:4 | separation:6 | abyss:4 | void:4 | wall:4 | fracture:4 | isolation:3
+bridge	CROSSING STRUCTURE TYPE	tunnel:6 | underpass:5 | subway:4 | culvert:4 | ford:3 | ferry:3
+bridge	OBSTACLE VS. PASSAGE	barrier:6 | wall:6 | blockade:5 | obstruction:5 | dam:5 | moat:5 | impasse:5 | obstacle:4 | barricade:4 | roadblock:4 | deadlock:4
+bridge	STRUCTURE TYPE (OVER VS. UNDER)	tunnel:7 | underpass:6 | subway:5 | culvert:4 | underground passage:4 | burrow:3
+bridge	BARRIER VS. PASSAGE	wall:6 | dam:5 | barricade:5 | blockade:5 | obstacle:5 | obstruction:4 | impediment:4 | moat:4 | fence:4 | rampart:3
+crane	vertical movement (verb: to crane)	duck:7 | lower:6 | retract:6 | withdraw:5 | tuck:5 | bow:5 | dip:5 | drop:4 | hunch:4 | shrink back:4 | pull back:4 | avert:3
+crane	mechanical lifting action	lower:6 | drop:6 | descend:5 | sink:5 | release:4 | deposit:4 | set down:4 | plunge:4 | submerge:3 | fall:3
+crane	bird taxonomy/morphology	heron:3 | egret:2 | stork:2
+crane	vertical movement action	lower:7 | drop:6 | descend:5 | sink:5 | depress:5 | plunge:5 | dip:4 | fall:4 | submerge:4 | push down:4 | press down:4 | bear down:3 | pitch:3
+crane	neck/head positioning	duck:6 | retract:5 | tuck:5 | withdraw:5 | hunch:4 | bow:4 | crouch:4 | shrink back:4 | curl:3 | cower:3
+crane	wading bird classification	heron:4 | egret:4 | bittern:3 | stork:3
+hammer	tool function	screwdriver:6 | wrench:5 | pliers:4 | saw:4 | drill:3 | chisel:3 | file:3 | clamp:4 | level:3
+hammer	fastening method	screwdriver:6 | power drill:5 | impact driver:4 | hex key:4 | Allen wrench:4 | ratchet:4
+hammer	destructive vs. constructive action	scalpel:4 | tweezers:4 | precision screwdriver:4 | fine-point tool:3 | jeweler's tool:3 | surgeon's instrument:3
+hammer	criticism/attack (verb sense)	praise:7 | laud:6 | acclaim:6 | extol:6 | endorse:5 | lionize:5 | commend:6 | approve:5 | applaud:5 | sanction:4 | celebrate:5 | indorse:4
+hammer	fastener removal	pry bar:5 | claw:5 | nail puller:6 | crowbar:5 | cat's paw:5 | nail extractor:6
+hammer	tool function/mechanism	screwdriver:5 | wrench:4 | pliers:3 | saw:3 | drill:3
+hammer	physical force application	feather:4 | caress:4 | scalpel:3 | tweezers:3
+mother	parental gender	father:7 | dad:6 | papa:6 | daddy:6 | sire:5 | patriarch:5 | paterfamilias:4 | pa:5 | begetter:4 | old man:4
+mother	generational position	child:6 | daughter:6 | son:6 | offspring:5 | progeny:5 | baby:5 | descendant:5 | children:5 | kid:4
+mother	nurturing behavior	neglect:5 | abandoner:5 | abuser:5 | neglecter:4 | ignore:3 | overlook:3 | slight:3
+mother	reproductive outcome	abort:4 | miscarry:4 | lose:3 | childless woman:4 | non-mother:3
+mother	nurturing action	neglect:5 | abandon:5 | abuser:5 | abandoner:4 | neglecter:4 | ignore:4 | overlook:3 | slight:3 | forsake:4 | desert:4
+key	importance/essentiality	trivial:7 | unimportant:7 | insignificant:7 | minor:6 | peripheral:6 | secondary:6 | nonessential:6 | inconsequential:6 | inessential:6 | incidental:6 | marginal:5 | subsidiary:5 | ancillary:5 | superficial:5 | negligible:5 | tangential:5 | dispensable:5 | supplementary:4 | auxiliary:4 | extraneous:4 | expendable:5 | accessory:4 | immaterial:4 | optional:4 | least:3
+key	lock mechanism	lock:7 | padlock:6 | deadbolt:5 | latch:5 | bolt:5 | hasp:4 | shackle:4 | barrier:3
+key	musical harmony	off-key:7 | out of tune:7 | dissonance:5 | atonality:5 | dissonant:6 | discordant:6 | discord:4 | atonal:5 | cacophony:4 | disharmonious:5 | cacophonous:4 | jarring:4 | flat:4 | sharp:4 | disharmony:4
+key	answers/solutions	question:6 | problem:5 | puzzle:5 | riddle:4 | mystery:4 | enigma:4 | unknown:4
+key	access/entry	expulsion:5 | ejection:5 | removal:5 | exclusion:5 | discharge:5 | dismissal:5 | ouster:5 | rejection:4 | banishment:4 | eviction:4 | lockout:4 | barring:4
+key	ACCESS MECHANISM	lock:6 | barrier:5 | bolt:4 | obstacle:4 | blockade:4 | padlock:4 | deadbolt:3 | latch:3
+key	PROBLEM-SOLVING	question:5 | mystery:5 | puzzle:4 | riddle:4 | enigma:4 | problem:4 | unknown:3 | confusion:3
+honey	TASTE/FLAVOR	vinegar:7 | bitter:6 | sour:6 | acrid:5 | tart:5 | astringent:5 | pungent:4 | acidic:4 | brine:4 | gall:5 | bile:4 | wormwood:5
+honey	TERM OF ENDEARMENT	witch:6 | hag:6 | monster:6 | crone:5 | gorgon:5 | horror:5 | frump:4 | bag:4 | creep:5 | beast:5 | dog:4 | wretch:4 | villain:5 | fiend:5 | devil:4 | scoundrel:4 | rat:4 | snake:4 | enemy:5 | nemesis:4
+honey	QUALITY/DESIRABILITY (of a thing or outcome)	dud:6 | turkey:6 | stinker:6 | flop:5 | bust:5 | lemon:6 | failure:5 | loser:5 | disappointment:5 | letdown:5 | disaster:4 | clunker:5 | bomb:4 | dog:4
+honey	taste/flavor quality	vinegar:7 | bile:6 | gall:6 | lemon juice:5 | bitters:5 | wormwood:5 | quinine:4 | pickle brine:4 | sour:4 | bitter:4
+honey	term of endearment vs. insult	witch:6 | hag:6 | monster:6 | crone:5 | gorgon:5 | horror:5 | dog:4 | bag:4 | frump:4 | beast:4 | toad:4 | troll:4 | wretch:3 | creep:3 | rat:3
+dog	domestic pet type	cat:7 | feline:5 | kitty:4 | fish:3 | bird:3 | kitten:4 | hamster:2 | tabby:3 | reptile:2
+dog	moral character (slang)	saint:6 | hero:6 | heroine:6 | angel:5 | gentleman:5 | lady:5 | idol:4 | mensch:4 | prince:3 | paragon:4
+dog	attractiveness (slang)	beauty:6 | knockout:5 | stunner:5 | hottie:5 | fox:5 | bombshell:4 | looker:4 | babe:4 | ten:4 | dreamboat:3
+dog	pursuit/tracking behavior	leave:5 | abandon:5 | release:4 | ignore:4 | miss:3 | lose:3
+dog	verbal action (to dog/pursue)	leave:5 | abandon:5 | release:5 | miss:4 | avoid:4 | ignore:4 | let go:4 | undog:3
+dog	criticism (to dog on someone)	praise:7 | laud:6 | extol:6 | compliment:6 | applaud:5 | eulogize:5 | commend:5 | tout:4 | recommend:4 | extoll:4
+cat	domestic pet type	dog:7 | canine:6 | puppy:5 | hound:5 | mutt:4 | pooch:4 | fish:3 | bird:3 | hamster:2
+cat	animal behavior/personality archetype	dog:6 | golden retriever:5 | Labrador:4 | loyal hound:4 | pack animal:4 | social animal:3
+cat	predator-prey relationship	mouse:6 | rat:5 | bird:5 | canary:5 | rodent:4 | prey:5 | songbird:4 | sparrow:3 | fish:3
+cat	slang: cool person (cat/hip cat)	square:6 | nerd:4 | dork:4 | uncool person:4 | wallflower:3 | stiff:3
+cat	slang for person type	square:5 | chick:4 | doll:3 | woman:3
+cat	feline vs canine family	dog:7 | wolf:5 | coyote:4 | fox:4 | jackal:3 | hyena:3
+river	WATER FLOW	lake:6 | pond:5 | reservoir:5 | still water:6 | standing water:6 | pool:4 | lagoon:4 | sea:3 | ocean:3 | bay:3
+river	water vs. land	desert:6 | land:5 | dry land:6 | mountain:4 | plain:4 | arid land:5 | wasteland:4 | terra firma:4 | valley:3 | terrain:3 | drought:4 | solid ground:5 | parched earth:4
+river	NATURAL vs. ARTIFICIAL WATERWAYS	canal:5 | aqueduct:5 | channel:4 | ditch:4 | drainage ditch:4 | irrigation channel:4 | man-made waterway:5
+river	water flow/movement	lake:6 | pond:5 | reservoir:4 | still water:5 | pool:4 | lagoon:4 | stagnant water:5 | standing water:5 | ocean:3 | sea:3 | puddle:3
+river	natural vs. artificial waterway	canal:5 | aqueduct:4 | channel:3 | ditch:3 | irrigation ditch:4 | spillway:3 | conduit:3
+music	sound vs. absence of sound	silence:7 | quiet:5 | stillness:5 | hush:4 | soundlessness:6 | muteness:4 | musiclessness:4 | dead air:5
+music	organized sound vs. disordered sound	noise:6 | cacophony:6 | din:5 | racket:5 | dissonance:5 | discord:5 | clamor:4 | static:4 | discordance:5 | pandemonium:4 | commotion:3 | white noise:3 | sonic chaos:4
+music	artistic expression vs. utilitarian communication	speech:4 | prose:3 | talk:3 | spoken word:3 | plain speech:3 | lecture:3 | conversation:2
+music	ORGANIZED SOUND VS. CHAOTIC SOUND	noise:7 | cacophony:6 | din:5 | racket:5 | clamor:5 | static:5 | dissonance:5 | discord:5 | white noise:4 | random noise:5 | chaos:4 | commotion:4 | clatter:4 | bedlam:4
+music	ART FORM VS. NON-ART	speech:4 | prose:3 | conversation:3 | mundane sound:3 | utilitarian noise:3
+music	PLEASURABLE SOUND VS. UNPLEASANT SOUND	cacophony:6 | discordance:5 | jarring noise:5 | grating sound:5 | screeching:4 | caterwauling:5 | disharmony:5 | harsh noise:4 | fingernails on chalkboard:4 | unpleasant noise:4
+sugar	TASTE QUALITY	salt:7 | bitter:6 | sour:6 | vinegar:5 | lemon:4 | quinine:4 | bitters:4 | bitterness:5 | unsweetened:5 | tartness:4 | savory:4 | acidity:4 | umami:3 | sourness:5 | tart:4 | brine:4 | acrid:4 | pungent:3
+sugar	DIETARY/HEALTH PERCEPTION	protein:4 | fiber:4 | vegetables:3 | whole foods:4 | nutrients:3 | vitamins:3 | kale:3 | health food:3
+sugar	SWEETENING FUNCTION	nonsugar:5 | antisugar:3 | unsweetened:5 | sugarless:4 | sugar-free:4
+sugar	METAPHORICAL DISPOSITION (sweetness as kindness)	vinegar:6 | spite:5 | venom:5 | bitterness:5 | sourpuss:4 | nastiness:4 | acid:4 | gall:4
+sugar	culinary function in food preparation	salt:7 | vinegar:5 | spice:3 | pepper:4 | lemon juice:4 | pickle:3 | brine:4
+sugar	health and dietary perception	fiber:4 | protein:3 | vegetables:3 | nutrition:4 | health food:4 | whole foods:3 | antisugar:2 | nonsugar:2
+sugar	metaphorical/social connotation	vinegar:6 | spite:5 | venom:5 | bitterness:5 | sourpuss:4 | gall:4 | acid:4 | harshness:4 | meanness:4 | cruelty:4
+peace	armed conflict	war:7 | warfare:7 | combat:6 | battle:6 | fighting:6 | armed conflict:6 | hostilities:6 | military conflict:6 | bloodshed:5 | belligerence:5 | aggression:5 | invasion:4 | siege:4 | insurgency:4 | militarism:4 | violence:5 | offensive:4 | warmongering:4
+peace	internal mental state	anxiety:7 | turmoil:7 | agitation:6 | anguish:6 | distress:6 | worry:6 | unrest:6 | inner turmoil:6 | restlessness:5 | anxiousness:5 | torment:5 | perturbation:5 | disquiet:5 | upset:5 | frustration:5 | troubled mind:5 | mental anguish:4 | nervousness:4 | dread:4 | panic:4 | fear:4
+peace	social harmony	conflict:7 | strife:7 | discord:6 | dissension:6 | contention:6 | disagreement:6 | disharmony:6 | fighting:6 | feuding:5 | hostility:5 | antagonism:5 | friction:5 | quarreling:5 | dissidence:5 | animosity:5 | division:5 | acrimony:5 | enmity:5 | trouble:4 | turbulence:4 | infighting:4 | factionalism:4
+peace	environmental tranquility	noise:6 | commotion:6 | tumult:6 | chaos:6 | disturbance:6 | uproar:6 | clamor:5 | din:5 | racket:5 | upheaval:5 | pandemonium:5 | bedlam:5 | disorder:5 | hubbub:4 | mayhem:4 | turmoil:5 | alarum:3
+peace	social order	turmoil:6 | chaos:6 | upheaval:6 | unrest:6 | disorder:6 | anarchy:5 | tumult:5 | strife:5 | civil unrest:5 | rioting:5 | pandemonium:5 | mayhem:5 | bedlam:4 | lawlessness:4 | insurrection:4 | rebellion:4 | revolution:4 | violence:5
+peace	inner tranquility	anxiety:6 | turmoil:6 | anguish:6 | distress:6 | agitation:6 | worry:5 | anxiousness:5 | inner turmoil:6 | torment:5 | restlessness:5 | unease:5 | disquiet:5 | perturbation:5 | trouble:4 | frustration:4 | mental anguish:5 | emotional turmoil:5 | stress:5 | dread:4 | panic:4
+peace	interpersonal harmony	conflict:6 | strife:6 | discord:6 | dissension:5 | disagreement:5 | contention:5 | disharmony:5 | animosity:5 | hostility:5 | feuding:5 | quarreling:4 | enmity:5 | antagonism:5 | acrimony:4 | bad blood:4 | friction:4 | dissidence:4 | ill will:4
+peace	environmental stillness	noise:6 | commotion:6 | clamor:5 | din:5 | racket:5 | uproar:5 | disturbance:5 | tumult:5 | hubbub:4 | cacophony:4 | pandemonium:4 | alarum:3 | bustle:3 | hullabaloo:4
+remind	memory activation	forget:7 | cause to forget:7 | make forget:6 | let slip:5 | allow to forget:5 | erase from memory:5 | obliterate:4 | suppress:4 | repress:4 | blank out:4 | lose track of:4 | neglect:3 | overlook:3
+remind	attention direction	distract:6 | deflect:5 | divert:5 | ignore:4 | disregard:4 | turn attention from:4 | draw away:4 | draw attention away:5 | misdirect:4 | steer away from:4 | sidetrack:4 | obscure:3 | bury:3 | overlook:3 | gloss over:3 | brush aside:3
+remind	memory retrieval	forget:7 | let slip:6 | cause to forget:6 | make forget:6 | obliterate from memory:5 | erase from memory:5 | blank out:5 | put out of mind:5 | consign to oblivion:4 | lose track of:4 | let fade:4 | let lapse:4 | slip one's mind:4
+remind	information communication	withhold:4 | conceal:4 | keep from:4 | suppress:4 | hide:3 | obscure:3 | allow to forget:5 | let slip away:4 | neglect to mention:4
+alarm	emotional state	calm:7 | calmness:7 | tranquility:7 | composure:7 | serenity:6 | peace:6 | equanimity:6 | repose:6 | security:6 | placidity:5 | quietness:5 | ease:5 | assurance:5 | relaxation:5 | confidence:5 | contentment:5 | sangfroid:5 | unflappability:5 | imperturbability:5 | nonchalance:4 | peace of mind:6 | peacefulness:6 | optimism:4 | hopefulness:4 | sanguinity:4 | comfort:4 | poise:4 | unconcern:4 | insouciance:3
+alarm	interpersonal action	reassure:7 | calm:7 | soothe:6 | comfort:6 | relieve:6 | pacify:6 | assure:6 | put at ease:6 | settle:5 | console:5 | hearten:5 | encourage:5 | tranquilize:5 | quiet:5 | solace:5 | cheer:4 | inspire:4 | gladden:4 | steel:4 | embolden:4 | buoy:3
+alarm	signal function	all-clear:7 | all-clear signal:7 | lullaby:6 | stand-down:5 | cease-fire signal:4 | reveille:3
+alarm	action/effect on others	reassure:7 | calm:7 | soothe:6 | comfort:6 | assure:6 | settle:6 | relieve:6 | pacify:6 | tranquilize:5 | compose:5 | quiet:5 | hearten:5 | encourage:5 | console:5 | solace:5 | cheer:5 | gladden:5 | inspire:4 | steel:4 | embolden:4 | placate:4 | mollify:4 | lull:4
+alarm	signal/device function	lullaby:7 | all-clear:7 | white noise machine:5 | silence:5 | all-clear signal:6 | stand-down:5 | off switch:4 | snooze:3
+shiver	body movement/control	steady:7 | still:7 | be still:6 | calm:6 | motionless:6 | composed:5 | unmoving:5 | stable:5 | relaxed:5 | at rest:5 | poised:4 | controlled:4 | settled:4 | serene:3
+shiver	temperature sensation	swelter:6 | overheat:6 | sweat:6 | burn up:5 | flush:5 | bake:5 | roast:5 | perspire:5 | broil:4 | sizzle:4 | glow with warmth:4 | feel toasty:3
+shiver	emotional state	composure:6 | calm:6 | equanimity:6 | tranquility:6 | aplomb:5 | serenity:5 | self-possession:5 | imperturbability:5 | steadiness:5 | poise:5 | unflappability:4 | coolness:4 | sangfroid:4 | tranquillity:5 | collectedness:4 | peace:4 | mend:2 | fix:2
+shiver	PHYSICAL TEMPERATURE RESPONSE	sweat:6 | perspire:6 | swelter:6 | overheat:5 | flush:5 | burn up:5 | roast:4 | broil:4 | bake:4 | feel feverish:4 | break a sweat:4 | glow with heat:4
+shiver	BODILY MOVEMENT QUALITY	steady:7 | still:7 | motionless:6 | stable:6 | calm:5 | unmoving:5 | composed:5 | controlled:5 | relaxed:4 | at rest:4 | poised:4 | serene:4
+shiver	STRUCTURAL INTEGRITY	mend:5 | fix:5 | repair:5 | restore:4 | whole:4 | intact:4 | unbroken:4 | piece together:3
+calendar	TIME-TRACKING SCALE	clock:5 | watch:5 | stopwatch:5 | timer:4 | hourglass:4 | sundial:4 | chronometer:4 | metronome:3
+calendar	TEMPORAL ORIENTATION	spontaneity:5 | improvisation:4 | whim:4 | randomness:4 | unscheduled time:5 | free time:4 | aimlessness:3 | living in the moment:4
+calendar	INFORMATION ORGANIZATION	chaos:4 | disorder:4 | disarray:3 | randomness:3 | blank slate:3
+calendar	TEMPORAL ORGANIZATION VS. SPONTANEITY	spontaneity:5 | improvisation:4 | whim:4 | impulse:4 | randomness:4 | chaos:3 | disorder:3 | unscheduled:3
+calendar	RECORD OF TIME VS. TIMELESSNESS	eternity:4 | timelessness:4 | the eternal present:4 | infinity:3 | permanence:3
+forgive	MORAL RESPONSE TO WRONGDOING	avenge:7 | retaliate:7 | punish:7 | revenge:7 | get even:6 | requite:6 | penalize:6 | settle the score:6 | pay back:6 | discipline:5 | redress:4 | prosecute:4 | exact revenge:7 | take revenge:6 | take vengeance:7 | exact retribution:6 | seek vengeance:6 | seek retribution:6 | repay in kind:5 | make pay:5 | hold a grudge:5 | bear a grudge:5 | sanction:4 | exact justice:4 | hold to account:4
+forgive	EMOTIONAL STANCE TOWARD OFFENDER	resent:7 | hate:6 | loathe:6 | detest:6 | despise:6 | abhor:6 | abominate:5 | execrate:5 | harbor resentment:6 | dislike:5 | hold a grudge:7 | bear a grudge:7 | hold in contempt:5 | nurse a grievance:5 | nurse a grudge:6 | carry bitterness:5 | remain bitter:5 | hold onto anger:5
+forgive	ACCOUNTABILITY AND JUDGMENT	blame:7 | condemn:7 | accuse:6 | censure:6 | denounce:6 | hold responsible:6 | reproach:5 | indict:5 | charge:5 | rebuke:5 | castigate:5 | heed:3 | note:3 | mark:3 | mind:3 | hold accountable:6 | reprove:5 | find fault with:5 | point the finger at:4 | chastise:5 | impute guilt:4 | impute:4 | inculpate:4
+moment	TEMPORAL DURATION	eternity:7 | forever:7 | eon:6 | aeon:6 | age:6 | era:6 | epoch:6 | lifetime:5 | century:5 | millennium:5 | perpetuity:6 | infinity:6 | ages:5 | years:4 | long haul:4 | extended period:4 | stretch:3 | duration:3 | while:3 | span:3 | spell:3
+moment	IMPORTANCE/SIGNIFICANCE	triviality:6 | insignificance:6 | unimportance:6 | inconsequence:5 | pettiness:5 | paltriness:5 | worthlessness:5 | valuelessness:5 | littleness:4 | smallness:4 | slightness:4 | puniness:4 | irrelevance:4 | trifle:3 | nothing:3
+moment	TEMPORAL LOCATION	eternity:5 | forever:5 | past:4 | future:4 | history:4 | futurity:4 | yesteryear:4 | yesterday:3 | tomorrow:3 | yore:4 | hereafter:3 | offing:3 | antiquity:4 | long ago:3 | distant past:4 | distant future:3 | remote future:4
+moment	SIGNIFICANCE/IMPORTANCE	insignificance:7 | triviality:7 | unimportance:7 | inconsequence:6 | pettiness:6 | paltriness:5 | worthlessness:5 | valuelessness:5 | littleness:5 | smallness:5 | slightness:5 | puniness:4 | meaninglessness:5 | negligibility:5 | frivolity:4 | trifle:4
+anniversary	temporal frequency and cyclical recurrence	daily:5 | everyday occurrence:5 | quotidian event:4 | random date:4 | arbitrary day:4 | one-time event:4 | non-recurring event:5 | irregular occurrence:4 | sporadic event:3 | continuous:3 | perpetual:3
+anniversary	commemorative vs. ordinary time	ordinary day:6 | unremarkable day:5 | forgotten date:5 | unmarked day:5 | any other day:5 | just another day:6 | non-event:4 | routine day:4 | mundane day:4 | oblivion:3 | forgetting:3
+anniversary	temporal recurrence frequency	daily:5 | everyday:5 | quotidian:5 | weekly:4 | monthly:4 | hourly:5 | momentary:4 | constant:4 | continuous:4 | perpetual:4 | once-in-a-lifetime:5 | one-time event:5 | singular occurrence:5 | never-recurring:6 | unique occasion:4
+anniversary	commemorative significance	ordinary day:6 | regular day:6 | unremarkable day:6 | any other day:5 | non-event:5 | mundane occasion:5 | forgettable date:5 | random day:5 | unmarked time:5 | just another day:6
+anniversary	temporal orientation	anticipation:4 | countdown:4 | eve:4 | upcoming event:3 | future date:3 | premiere:4 | debut:5 | inauguration:5 | first occurrence:5 | inception:4 | beginning:4 | origin:4
+cloud	sky phenomena	clear sky:7 | sunshine:6 | blue sky:6 | sun:5 | sunlight:5 | fair weather:5 | clear skies:6 | open sky:5 | brightness:4 | starlight:3
+cloud	obscuring/clarity (verb sense)	clarify:7 | clear:7 | reveal:6 | illuminate:6 | brighten:6 | expose:6 | uncover:6 | unveil:6 | explain:5 | explicate:5 | elucidate:5 | lighten:5 | simplify:5 | decode:4 | unravel:4 | untangle:4 | unscramble:4 | streamline:3 | demystify:4 | enlighten:5
+cloud	emotional/mental state	clarity:6 | brightness:5 | sunniness:5 | cheer:4 | optimism:4 | lucidity:5 | clearheadedness:5 | serenity:4 | lightness:4 | radiance:4
+cloud	data storage location	local storage:7 | on-premises:6 | local:6 | hard drive:5 | local server:5 | physical storage:5 | desktop:4 | offline:4 | on-site:5 | edge:3 | local machine:3
+cloud	sky visibility	clear sky:7 | blue sky:6 | sunshine:6 | sunlight:5 | clear:5 | open sky:5 | fair weather:4 | sun:4 | cloudlessness:4 | starry sky:4
+cloud	clarity/obscuration (metaphorical)	clarify:7 | clear:6 | illuminate:6 | reveal:6 | explain:5 | clarity:5 | expose:5 | uncover:5 | brighten:5 | enlighten:5 | unveil:5 | elucidate:5 | explicate:4 | simplify:4 | decode:4 | unravel:4 | untangle:4 | demystify:4 | unscramble:3 | streamline:3 | undo:2
+cloud	emotional tone	silver lining:6 | sunshine:6 | brightness:5 | lighten:5 | cheer:4 | hope:4 | optimism:4 | ray of light:4 | clear skies:4
+garden	CULTIVATION VS WILDNESS	wilderness:7 | wild:6 | jungle:6 | forest:5 | untamed land:5 | overgrown lot:5 | wasteland:5 | thicket:4 | scrubland:4 | brush:4 | weeds:4 | undergrowth:4 | nature:3
+garden	NATURAL VS BUILT ENVIRONMENT	concrete:6 | pavement:6 | asphalt:5 | parking lot:5 | industrial site:5 | urban sprawl:5 | building:4 | factory:4 | construction site:4 | cityscape:4 | indoor:4 | interior:3
+garden	PRODUCTIVE VS BARREN LAND	desert:6 | wasteland:6 | barren land:6 | dustbowl:5 | dead zone:5 | fallow field:4 | scorched earth:4 | tundra:4 | desolation:4
+garden	CULTIVATION VS. WILDNESS	wilderness:7 | wild:6 | jungle:6 | wasteland:5 | untamed land:5 | forest:5 | uncultivated land:5 | scrubland:4 | thicket:4 | brush:4 | weeds:4 | overgrown lot:4 | fallow field:3 | prairie:3 | heath:3 | moor:3
+garden	NATURAL VS. BUILT ENVIRONMENT	parking lot:5 | pavement:5 | concrete:5 | asphalt:4 | urban sprawl:4 | industrial zone:4 | factory floor:4 | warehouse:3 | building:3 | construction site:3 | junkyard:3 | landfill:3
+garden	ORDINARINESS	strange:5 | unique:5 | unusual:5 | extraordinary:5 | exceptional:5 | rare:5 | remarkable:4 | exotic:4 | one-of-a-kind:4 | peculiar:4 | uncommon:4 | atypical:4
+mirror	LIGHT BEHAVIOR	window:6 | lens:4 | absorber:5 | black hole:5 | vantablack:4 | matte surface:5 | transparent glass:5 | prism:4 | diffuser:4 | opaque surface:3 | sponge:3
+mirror	IMAGE FIDELITY	funhouse mirror:5 | distorting lens:5 | caricature:4 | abstraction:4 | blur:4 | kaleidoscope:3 | filter:3
+mirror	SELF VS. OTHER PERCEPTION	window:7 | telescope:5 | microscope:4 | binoculars:4 | periscope:3 | viewport:4 | porthole:4 | looking glass:2
+mirror	METAPHORICAL FUNCTION	mask:6 | veil:5 | disguise:5 | smokescreen:4 | facade:4 | filter:4 | camouflage:4 | distortion:4 | illusion:4 | lie:3 | original:4
+mirror	REFLECTION VS TRANSPARENCY	window:7 | glass pane:5 | transparent surface:5 | lens:4 | clear glass:5 | porthole:4 | skylight:4 | peephole:4 | one-way glass:3
+mirror	REFLECTION VS ABSORPTION	black hole:6 | vantablack:5 | matte black surface:5 | void:4 | absorber:4 | light trap:4 | dark matter:3 | blackbody:4
+mirror	EXACT REPLICATION VS DISTORTION/DIFFERENCE	funhouse mirror:5 | distorting lens:5 | prism:4 | filter:4 | caricature:4 | parody:3 | transformation:3 | kaleidoscope:3
+mirror	SELF-FOCUSED VS OUTWARD-FOCUSED (metaphorical)	telescope:5 | microscope:4 | binoculars:4 | periscope:4 | window on the world:5 | outward gaze:4 | exploration:3
+piano	MUSICAL DYNAMICS (VOLUME)	forte:7 | fortissimo:6 | loud:6 | loudly:5 | mezzo-forte:4 | sforzando:4 | fortepiano:3 | crescendo:3 | marcato:3
+piano	INSTRUMENT SIZE/PORTABILITY	harmonica:5 | piccolo:5 | ukulele:4 | flute:4 | violin:4 | kazoo:4 | accordion:3 | guitar:3 | recorder:4 | ocarina:4 | penny whistle:4 | tambourine:3
+piano	INSTRUMENT SOUND PRODUCTION	synthesizer:4 | electronic keyboard:4 | trumpet:3 | flute:3 | drums:3 | voice:3 | theremin:4
+piano	INSTRUMENT COMPLEXITY/ACCESSIBILITY	triangle:5 | kazoo:5 | tambourine:5 | drum:4 | recorder:4 | bongos:4 | maracas:4 | hand drum:4 | woodblock:3 | finger cymbals:3
+thunder	VOLUME/LOUDNESS	silence:7 | whisper:6 | murmur:6 | hush:5 | quiet:5 | stillness:5 | mutter:5 | mumble:5 | soft sound:4 | rustle:4 | patter:4 | breathe:4 | sigh:4 | squeak:4 | pule:3 | mewl:3 | whimper:3
+thunder	SPEECH MANNER	whisper:7 | murmur:6 | mumble:6 | mutter:5 | breathe:5 | mouth:5 | speak softly:5 | undertone:4 | whimper:4 | grunt:3
+thunder	METEOROLOGICAL PHENOMENA	silence:5 | calm:5 | clear skies:4 | lightning:4 | thunderless:4 | stillness:4
+thunder	EMOTIONAL TONE OF SPEECH	whisper:5 | praise:5 | compliment:5 | soothe:4 | coo:4 | murmur:4 | gentle words:4 | sweet nothings:3
+thunder	VOLUME/SOUND INTENSITY	silence:7 | whisper:6 | murmur:5 | hush:5 | stillness:5 | mutter:4 | mumble:4 | quiet:4 | squeak:4 | whimper:4 | pule:3 | mewl:3 | breathe:3 | sigh:3 | rustle:3 | peep:3
+thunder	ATMOSPHERIC PHENOMENA	calm:6 | stillness:5 | clear skies:5 | fair weather:5 | silence:4 | tranquility:4 | serenity:4 | thunderless:3
+thunder	MANNER OF SPEECH	whisper:6 | murmur:5 | mumble:5 | mutter:5 | mouth:4 | breathe:4 | whimper:4 | squeak:4 | praise:3 | compliment:3
+thunder	PAIRED STORM PHENOMENA	lightning:5 | flash:4
+whisper	VOLUME/LOUDNESS	shout:7 | yell:7 | scream:6 | roar:6 | bellow:6 | holler:6 | bawl:5 | thunder:5 | boom:5 | blare:5 | clamour:4 | cry out:5 | shriek:6 | howl:5 | bark:4 | speak up:4 | screech:5 | blast:4 | wail:4 | call out:4 | belt out:4 | raise one's voice:4
+whisper	MANNER OF COMMUNICATION	proclaim:6 | announce:6 | broadcast:6 | declare:5 | publicize:5 | shout from the rooftops:5 | trumpet:5 | blurt out:5 | advertise:4 | herald:4 | pronounce:4 | divulge:4 | disclose:4 | make public:4 | speak openly:4 | air publicly:3
+whisper	SECRECY/OPENNESS	announce:6 | proclaim:6 | broadcast:6 | declare:5 | publicize:5 | shout from the rooftops:6 | trumpet:5 | advertise:4 | disclose:4 | divulge:4 | publish:4 | make public:5 | air:3
+whisper	EMOTIONAL INTENSITY	scream:6 | shriek:6 | roar:5 | rage:4 | rant:4 | explode:4 | erupt:3 | thunder:4 | storm:3
+anchor	fixedness/attachment	detach:7 | unfasten:7 | release:6 | loosen:6 | untether:6 | unanchor:6 | unfix:6 | free:6 | loose:5 | unloose:5 | unloosen:5 | disconnect:5 | disengage:5 | extract:4 | uproot:4 | pry:4 | prize:4 | pull:4 | wrest:4 | yank:4 | dislodge:4
+anchor	nautical state/action	sail:7 | set sail:7 | weigh anchor:6 | embark:6 | launch:5 | depart:5 | cast off:5 | put to sea:5 | get underway:5 | shove off:4 | voyage:3
+anchor	buoyancy/weight	buoy:7 | float:6 | life preserver:5 | life jacket:5 | balloon:4 | cork:4 | bobber:4
+anchor	stability/change	destabilizer:6 | disruptor:5 | unsettling force:5 | liability:4 | loose cannon:4 | wild card:4 | drifter:4 | rolling stone:3
+anchor	fixedness/movement	detach:7 | unfasten:6 | loosen:6 | release:6 | free:6 | untether:6 | unanchor:6 | loose:5 | unfix:5 | unloose:5 | unloosen:5 | uproot:5 | dislodge:5 | set adrift:6 | cast off:6 | extract:4 | pull:4 | pry:4 | yank:4 | wrest:4 | prize:4 | drift:5 | float:4 | sail:4 | embark:4 | launch:4
+anchor	nautical function	buoy:7 | float:5 | sail:4 | sea anchor:3 | drogue:3
+anchor	stability/instability	destabilizer:6 | unsettling force:5 | disruptor:5 | loose cannon:5 | wildcard:4 | liability:4 | weakness:4 | uncertainty:4 | chaos:4 | turbulence:4 | volatility:4 | instability:5
+anchor	broadcast role	field reporter:5 | correspondent:4 | contributor:4 | stringer:4 | guest:3 | backup:3
+candle	light source technology	electric light:6 | lightbulb:6 | LED:6 | fluorescent light:5 | electric lamp:5 | neon light:5 | laser:5 | flashlight:5 | halogen lamp:5 | floodlight:5 | streetlight:4 | spotlight:5 | incandescent bulb:5 | electric chandelier:4 | headlight:4
+candle	permanence/durability	eternal flame:4 | lighthouse beacon:3 | permanent fixture:3 | sun:4 | stars:3
+candle	brightness/intensity	spotlight:5 | floodlight:5 | searchlight:5 | sun:5 | halogen lamp:4 | stadium lights:4 | headlights:4 | darkness:4 | blackout:3
+candle	illumination intensity	sun:6 | floodlight:5 | searchlight:5 | spotlight:5 | lighthouse beam:5 | stadium lights:5 | blinding light:5 | high beams:4 | arc lamp:4 | klieg light:4
+candle	temporal/permanence quality	eternal flame:5 | permanent fixture:4 | everlasting light:4 | indestructible object:3
+compass	NAVIGATION/DIRECTION-FINDING	disorientation:6 | aimlessness:5 | confusion:5 | getting lost:5 | wandering:4 | directionlessness:5 | bewilderment:4 | maze:4 | labyrinth:4 | blindness:3 | randomness:3
+compass	SCOPE/RANGE (verb sense: to encompass)	miss:6 | fail:6 | exclude:6 | lose:5 | omit:5 | overlook:5 | neglect:5 | slight:4 | skimp:4 | abandon:4 | forget:4 | bungle:4 | mismanage:4 | liberate:3 | expand:3
+compass	SPATIAL POSITION (relative to a boundary)	center:6 | core:6 | heart:6 | middle:6 | interior:5 | inside:5 | within:4 | nucleus:5 | hub:4
+compass	NAVIGATIONAL GUIDANCE	disorientation:6 | aimlessness:5 | wandering:4 | lostness:5 | confusion:4 | directionlessness:6 | bewilderment:4
+compass	SCOPE/RANGE	narrowness:6 | limitation:5 | restriction:5 | constriction:5 | constraint:4 | expand:3 | infinity:4 | boundlessness:4
+compass	ACCOMPLISHMENT (verb sense)	fail:7 | miss:6 | lose:5 | bungle:5 | mismanage:4 | abandon:4 | forget:3 | neglect:4 | fall short:5 | botch:4
+compass	BOUNDARY/ENCLOSURE	center:6 | core:6 | heart:5 | middle:5 | interior:5 | inside:5 | within:4 | nucleus:4 | liberate:3 | release:3
+harvest	GATHERING vs. DISPERSING	scatter:6 | disperse:6 | sow:5 | spread:5 | disseminate:5 | distribute:4 | broadcast:5 | strew:5 | diffuse:4
+harvest	ABUNDANCE vs. SCARCITY (outcome)	famine:6 | crop failure:6 | blight:5 | drought:5 | dearth:5 | scarcity:5 | barrenness:4 | failed harvest:4 | poor yield:4 | shortage:4 | want:3
+harvest	agricultural cycle stage	sow:7 | plant:7 | seed:6 | cultivate:5 | planting:7 | sowing:7 | seeding:6 | till:5 | germinate:4 | propagate:4 | transplant:4 | plow:4 | nurture:3 | tend:3 | prepare the soil:4 | spring planting:6
+harvest	abundance vs. scarcity	famine:6 | crop failure:6 | blight:5 | drought:4 | scarcity:4 | dearth:4 | barrenness:4 | failed crop:5 | poor yield:4 | shortage:3 | want:3
+island	LANDMASS CONNECTIVITY	mainland:7 | continent:6 | main:5 | landmass:4 | terra firma:3 | peninsula:3 | interior:3 | hinterland:3
+island	GEOGRAPHIC SCALE	continent:6 | mainland:5 | supercontinent:5 | landmass:4 | Eurasia:4 | Pangaea:4 | subcontinent:3
+island	ISOLATION vs. CONNECTION (metaphorical)	network:5 | web:4 | community:4 | collective:4 | hub:4 | nexus:4 | interconnection:4 | crossroads:4 | mainland:4 | mainstream:3 | grid:3
+island	LAND CONNECTIVITY	mainland:7 | continent:6 | main:5 | landmass:4 | terra firma:3 | peninsula:2
+island	SCALE/SIZE OF LANDMASS	continent:7 | mainland:6 | supercontinent:5 | landmass:5
+island	LAND VS. WATER	lake:6 | sea:5 | ocean:5 | lagoon:4 | pond:4 | bay:3 | gulf:3
+journey	MOVEMENT VS. STASIS	stay:7 | stasis:6 | stillness:6 | standstill:6 | immobility:6 | remaining:5 | stop:5 | abiding:5 | settling:5 | tarrying:4 | bide:4 | dwelling:5 | wait:4 | rootedness:5 | delay:3 | stopover:3 | pause:4 | fixedness:5 | inertia:5 | settlement:5 | halt:5 | residence:5 | rest:4 | anchoring:4 | permanence:5 | sedentariness:5 | motionlessness:6 | repose:3
+journey	PROCESS VS. ENDPOINTS	destination:6 | arrival:6 | origin:5 | departure point:4 | home:5 | starting point:4 | endpoint:5 | terminus:5 | goal:4 | finish:4 | conclusion:4 | beginning:3 | source:3
+journey	PROGRESSION VS. STAGNATION	stagnation:6 | regression:5 | decline:4 | standstill:5 | rut:5 | dead end:5 | impasse:5 | going nowhere:5 | treading water:4 | backsliding:4 | atrophy:4 | entropy:3 | stuck:5 | trapped:4 | paralysis:5
+journey	DEPARTURE VS. ARRIVAL	arrival:6 | destination:5 | homecoming:5 | return:5 | terminus:4 | landing:4 | completion:4 | endpoint:4 | finish:3
+journey	ORIGIN VS. DESTINATION	home:5 | origin:4 | starting point:4 | point of departure:4 | source:3
+lantern	light source type	flashlight:5 | torch:4 | spotlight:5 | headlamp:4 | floodlight:4 | laser:4 | laser pointer:4 | LED light:4 | electric lamp:4 | searchlight:5 | penlight:4 | streetlight:3 | neon light:3 | fluorescent light:3 | strobe light:3
+lantern	illumination vs. darkness	darkness:6 | shadow:5 | blackout:5 | obscurity:4 | gloom:5 | dimness:4 | murk:4 | pitch black:5
+meadow	vegetation density and type	forest:7 | woods:6 | woodland:6 | jungle:6 | thicket:5 | grove:5 | copse:5 | timberland:5 | rainforest:5 | scrubland:4 | brush:4 | chaparral:4
+meadow	land use and cultivation	cropland:6 | farmland:5 | field:4 | plantation:5 | orchard:4 | cultivated land:5 | vineyard:4 | agricultural land:5 | tilled land:5 | plowed field:5 | tilled soil:4 | garden:3
+meadow	terrain moisture and type	swamp:5 | marsh:5 | bog:5 | wetland:5 | fen:5 | mire:4 | quagmire:4 | bayou:4 | desert:5 | wasteland:4 | barren:4 | tundra:4
+meadow	development and urbanization	city:5 | metropolis:5 | downtown:5 | concrete jungle:5 | pavement:4 | industrial zone:4 | parking lot:4 | suburb:3 | urban landscape:5 | urban area:5 | asphalt:4 | town:3 | cityscape:4
+meadow	vegetation density	forest:7 | woods:6 | woodland:6 | jungle:6 | thicket:5 | grove:5 | copse:5 | timberland:5 | rainforest:5 | brushland:4 | scrubland:4 | orchard:3
+meadow	terrain moisture and fertility	desert:6 | wasteland:6 | barren land:5 | badlands:5 | tundra:4 | scrubland:4 | dustbowl:5 | arid land:5 | salt flat:4 | rocky terrain:4 | moonscape:4
+orchard	cultivation and human management	wild forest:6 | wilderness:6 | jungle:5 | untamed woodland:5 | natural forest:5 | virgin forest:5 | old-growth forest:5 | scrubland:4 | wasteland:4 | fallow land:4 | abandoned field:3 | thicket:3
+orchard	vegetation type and density	desert:5 | barren land:5 | grassland:4 | prairie:4 | meadow:4 | tundra:4 | steppe:4 | parking lot:3 | bare field:3 | cleared land:3
+orchard	cultivation vs. wilderness	wild forest:6 | wilderness:6 | jungle:5 | untamed woodland:5 | wildwood:5 | natural forest:5 | old-growth forest:5 | primeval forest:5 | thicket:4 | scrubland:4 | brush:4 | wild grove:4 | uncultivated land:5 | virgin forest:5
+orchard	productive agricultural land vs. barren/unproductive land	desert:5 | wasteland:5 | barren land:5 | badlands:4 | fallow field:4 | dustbowl:4 | tundra:3 | rocky terrain:3 | dead zone:3
+puzzle	COGNITIVE STATE	clarity:7 | understanding:6 | comprehension:6 | certainty:5 | enlightenment:5 | lucidity:5 | grasp:4 | insight:4 | knowledge:4 | assurance:4 | confidence:4 | obviousness:5 | self-evidence:4 | transparency:4
+puzzle	COMMUNICATIVE ACTION	clarify:7 | explain:7 | elucidate:6 | enlighten:6 | illuminate:6 | interpret:5 | illustrate:5 | inform:5 | demystify:6 | unpuzzle:5 | spell out:5 | make clear:6 | reassure:4 | satisfy:4 | resolve:5
+puzzle	PROBLEM-SOLUTION STRUCTURE	solution:7 | answer:7 | resolution:6 | explanation:6 | key:5 | revelation:5 | discovery:5 | denouement:4 | conclusion:4 | open book:4 | straightforward matter:4 | no-brainer:4 | given:3
+puzzle	cognitive clarity	clarify:7 | explain:6 | elucidate:6 | enlighten:6 | illuminate:6 | clear up:6 | make clear:6 | demystify:5 | unpuzzle:5 | spell out:5 | interpret:5 | illustrate:5 | inform:4 | reveal:4 | disclose:4
+puzzle	problem-solution	solution:7 | answer:7 | resolution:6 | key:5 | explanation:5 | solve:5 | fix:4 | conclusion:4
+puzzle	simplicity of understanding	obviousness:6 | clarity:6 | simplicity:5 | straightforwardness:5 | transparency:5 | certainty:5 | plain truth:5 | open book:4 | no-brainer:4 | given:4 | self-evident fact:4 | assure:3 | reassure:3 | satisfy:3
+quilt	BEDDING WEIGHT/WARMTH	sheet:6 | flat sheet:6 | top sheet:5 | fitted sheet:5 | thin blanket:4 | summer sheet:4 | percale sheet:4 | cotton sheet:4 | bare mattress:5 | no covering:6
+quilt	TEXTILE CONSTRUCTION	plain weave:4 | unpieced fabric:5 | single-ply fabric:5 | sheet:5 | unstitched cloth:5 | unpadded fabric:5 | solid fabric:4 | single-layer textile:5 | bolt of cloth:4 | solid cloth:4 | seamless textile:5 | whole cloth:4 | unstitched material:3
+quilt	bedding weight and warmth	sheet:6 | flat sheet:6 | top sheet:5 | bedsheet:5 | lightweight blanket:4 | summer sheet:4 | thin cover:4 | muslin sheet:3 | linen sheet:3
+rainbow	color spectrum	monochrome:7 | monochromatic:7 | colorless:6 | achromatic:6 | black-and-white:6 | grayscale:6 | monotone:5 | solid:5 | single-colored:5 | grey:4 | neutral:4 | gray:4 | uncolored:4 | decolorized:4 | monochromic:5
+rainbow	VISUAL BRIGHTNESS/VIBRANCY	dull:5 | drab:5 | faded:5 | washed-out:5 | pale:5 | muted:4 | pallid:4 | dingy:4 | faint:4 | lackluster:4 | unbrilliant:3 | subdued:3
+rainbow	METEOROLOGICAL/PHYSICAL NATURE	storm cloud:5 | thundercloud:5 | darkness:5 | overcast:4 | gloom:4 | fog:4 | smog:4 | shadow:4 | eclipse:4 | night sky:3 | blackout:3
+rainbow	symbolic meaning	despair:5 | gloom:5 | bleakness:5 | dreariness:4 | uniformity:4 | monotony:4 | conformity:3 | darkness:5 | hopelessness:4 | homogeneity:3 | grayness:3 | exclusion:3
+rainbow	visual brightness/vividness	dull:5 | faded:5 | pale:5 | washed-out:5 | muted:5 | drab:5 | pallid:4 | faint:4 | dim:4 | unbrilliant:4 | lackluster:4 | dingy:3 | dreary:3 | somber:3
+rainbow	atmospheric phenomenon	storm cloud:5 | thunderhead:5 | dark cloud:4 | overcast:4 | gloom:4 | fog:3 | mist:3 | darkness:4 | blackout:3 | eclipse:3
+saddle	riding equipment presence	bareback:7 | unsaddled:6 | bare-backed:6 | bare back:5 | without tack:5 | saddleless:5 | natural riding:4
+saddle	BURDEN/LOAD (VERB SENSE)	relieve:7 | unburden:7 | disburden:6 | lighten:6 | free:6 | ease:5 | alleviate:5 | discharge:5 | unload:5 | disencumber:5 | liberate:4 | release:4 | exonerate:4 | absolve:4
+saddle	TACKING UP ACTIONS	unsaddle:7 | offsaddle:6 | untack:5 | unlade:4 | disengage:3
+saddle	burden/encumbrance (verb sense)	relieve:7 | unburden:7 | free:6 | disburden:6 | disencumber:6 | lighten:6 | ease:5 | alleviate:5 | liberate:5 | release:5 | discharge:5 | unload:5 | extricate:4 | emancipate:4 | deliver:4
+saddle	mounting/securing equipment	unsaddle:7 | offsaddle:7 | untack:6 | unharness:5 | unbridle:5 | strip:4 | disengage:4
+telescope	optical magnification direction	microscope:7 | magnifying glass:4 | loupe:4 | endoscope:3 | electron microscope:5
+telescope	physical compression action	extend:7 | expand:7 | elongate:6 | lengthen:6 | stretch:6 | outstretch:5 | outspread:5 | open:5 | unfold:5 | protract:5 | uncompress:5 | decompress:5 | inflate:4 | dilate:4 | swell:4 | distend:4 | enlarge:4 | scatter:3 | disperse:3 | dissipate:3 | amplify:4 | grow:3 | arise:2 | spread:4 | raise:2
+telescope	temporal/narrative compression	expand:6 | stretch out:6 | protract:5 | draw out:5 | extend:5 | amplify:4 | dilate:4 | elaborate:5 | elongate:5 | prolong:5 | pad out:4 | lengthen:4
+telescope	optical magnification target	microscope:7 | magnifying glass:4 | endoscope:3 | electron microscope:5 | scanning electron microscope:4
+umbrella	PROTECTION FROM ELEMENTS	exposure:5 | bare head:4 | uncovered:5 | unprotected:5 | open sky:4 | getting soaked:5 | drenched:4 | sunburn:3 | rain-soaked:4
+umbrella	CONCEPTUAL SCOPE (figurative sense)	specific:5 | narrow:5 | particular:4 | individual:4 | fragmented:5 | piecemeal:5 | scattered:4 | siloed:4 | compartmentalized:5 | specialized:4 | discrete:4 | incomprehensive:4 | noncomprehensive:4 | limited:4 | standalone:3 | isolated:3
+umbrella	weather protection function	exposure:5 | sunburn:4 | drenching:4 | getting soaked:5 | unprotected:5 | bare-headed:4 | uncovered:5 | rain gear absence:3
+umbrella	organizational scope (figurative)	narrow:6 | specific:5 | limited:5 | specialized:5 | incomprehensive:4 | noncomprehensive:4 | niche:5 | particular:4 | piecemeal:5 | fragmented:5 | siloed:5 | standalone:4 | individual:4 | discrete:4 | compartmentalized:5
+umbrella	structural form	open sky:5 | canopyless:4 | roofless:4 | uncovered:5 | exposed:5 | bare:4
+village	settlement size and urbanization	city:7 | metropolis:7 | megalopolis:6 | urban center:6 | capital:5 | municipality:4 | town:4 | conurbation:6 | downtown:5 | megacity:6 | urban sprawl:5 | inner city:5 | metropolitan area:6 | cosmopolitan city:5 | cosmopolitan center:5 | cityscape:4 | global city:5 | urban jungle:4 | suburb:3
+village	geographic scope and reach	worldwide:5 | international:5 | global:5 | universal:4 | cosmopolitan:4 | transnational:4 | borderless:3 | planetary:4
+window	architectural opening type	door:6 | doorway:5 | entrance:4 | exit:4 | portal:4 | gateway:4 | hatch:3
+window	opacity/transparency	wall:6 | solid wall:6 | blank wall:6 | barrier:5 | partition:4 | blockage:4 | obstruction:4 | screen:3 | curtain:3 | shutter:3 | blind:3
+window	temporal opportunity	closure:5 | deadline:4 | missed opportunity:5 | closed door:5 | dead end:4 | impasse:4 | lockout:4 | cutoff:4
+window	architectural openings	door:5 | doorway:5 | entrance:4 | exit:4 | portal:4 | gate:4 | hatch:3 | passageway:3
+window	transparency/visibility	wall:6 | solid wall:7 | barrier:5 | blind wall:6 | partition:4 | screen:3 | curtain:3 | shutter:4 | blockade:3 | enclosure:3
+window	opportunity/access (metaphorical)	barrier:5 | dead end:5 | closed door:6 | blockage:4 | impasse:4 | obstacle:4 | lockout:4 | closure:5 | shutdown:4
+yarn	FIBER THICKNESS/STRUCTURE	thread:6 | rope:6 | cord:5 | twine:4 | cable:5 | filament:5 | hawser:5 | monofilament:4 | sewing thread:6 | embroidery floss:4 | wire:3 | string:3
+yarn	NARRATIVE VERACITY	truth:7 | fact:6 | factual account:6 | honest account:6 | straight story:5 | verified report:5 | documentary:4 | testimony:4 | confession:4 | plain truth:6 | gospel truth:6 | unvarnished truth:6 | accurate report:5 | journalism:3 | nonfiction:4
+yarn	NARRATIVE LENGTH/ELABORATION	summary:5 | soundbite:4 | précis:4 | one-liner:4 | brief account:5 | brief statement:4 | short answer:4 | synopsis:4 | concise account:4 | quip:3 | telegram:3 | bulletin:3 | blurb:3 | abstract:3 | terse statement:4 | bare facts:5 | terse reply:4
+yarn	TEXTILE THICKNESS/STRUCTURE	thread:6 | filament:5 | rope:6 | cord:5 | cable:5 | twine:4 | string:4 | fiber:4 | monofilament:5 | hawser:5 | wire:4
+yarn	VERACITY (storytelling sense)	truth:7 | fact:6 | factual account:6 | honest report:5 | straight story:5 | true story:6 | unvarnished truth:5 | accurate account:5 | plain facts:5 | testimony:4 | documentary:4 | nonfiction:5
+zebra	domestication status	horse:6 | donkey:5 | mule:5 | domestic horse:6 | pony:5 | draft horse:5 | workhorse:5 | Clydesdale:4 | thoroughbred:4 | livestock:4 | cattle:3 | farm animal:4
+zebra	visual pattern	solid-colored animal:5 | bay horse:4 | black horse:4 | white horse:4 | palomino:4 | chestnut horse:4 | plain animal:4 | unmarked animal:4 | monochrome animal:4
+zebra	habitat/geographic origin	polar bear:4 | arctic fox:4 | reindeer:4 | moose:3 | caribou:3 | musk ox:3 | penguin:3 | snowy owl:3
+zebra	wild vs. domesticated equines	horse:6 | domestic horse:7 | pony:5 | donkey:5 | mule:5 | draft horse:6 | workhorse:5 | riding horse:6 | mare:4 | stallion:4
+zebra	striped vs. solid coloration	solid-colored horse:5 | bay horse:4 | chestnut horse:4 | palomino:4 | white horse:4 | black horse:4 | albino animal:3
+zebra	African wildlife vs. familiar/common animals	cow:4 | sheep:4 | farm animal:4 | barnyard animal:4 | livestock:4 | pet:3 | house cat:3 | dog:3
+night sky	TIME OF DAY	day sky:7 | daytime sky:7 | daylit sky:6 | morning sky:5 | midday sky:6 | afternoon sky:5 | dawn sky:4 | dusk sky:3 | noonday sky:6 | noon sky:6 | sunlit sky:6 | bright sky:5 | twilight sky:3
+night sky	VISUAL CHARACTER	blue sky:6 | clear blue sky:6 | sunny sky:5 | cloudless day:4 | bright heavens:4 | sunlit heavens:4
+night sky	SPATIAL ORIENTATION	ground:4 | earth:4 | ocean floor:3 | seabed:3 | terra firma:3
+night sky	illumination and visibility	bright sky:6 | sunlit sky:6 | blue sky:5 | clear daylight:5 | blazing sky:5 | brilliant sky:5 | cloudless day:4 | sunny sky:5
+night sky	celestial features	sun-filled sky:6 | solar sky:5 | starless day:4 | daytime heavens:5
+boiling water	temperature state	ice water:7 | freezing water:7 | ice-cold water:6 | frozen water:6 | cold water:6 | frigid water:5 | chilled water:5 | icy water:5 | tepid water:4 | lukewarm water:4 | cool water:4 | room-temperature water:4
+boiling water	phase/physical state	ice:7 | solid ice:6 | frozen ice:6 | block of ice:5 | glacier ice:4 | permafrost:3
+boiling water	culinary/practical intensity	simmering water:5 | gently heated water:4 | barely warm water:4 | standing water:3 | still water:3 | unheated water:3
+boiling water	temperature	ice water:7 | ice-cold water:7 | freezing water:7 | cold water:6 | frigid water:6 | chilled water:5 | icy water:6 | glacial water:5 | cool water:4 | tepid water:3 | room-temperature water:3 | lukewarm water:2
+boiling water	thermal activity/agitation	still water:6 | calm water:5 | stagnant water:5 | standing water:4 | quiet water:4 | motionless water:5 | simmering water:3 | placid water:4
+boiling water	physical state	ice:7 | frozen water:7 | solid ice:6 | ice cubes:5 | frost:4 | glacier:4 | permafrost:3
+comfort food	culinary sophistication and presentation	haute cuisine:7 | nouvelle cuisine:6 | fine dining:6 | gourmet food:6 | molecular gastronomy:6 | avant-garde cuisine:6 | tasting menu:5 | Michelin-star cuisine:5 | fusion cuisine:5 | deconstructed dishes:5 | artisanal cuisine:4 | exotic cuisine:4 | experimental food:5 | chef's table experience:4 | foam and gel preparations:5
+comfort food	emotional and psychological function	challenging food:5 | unfamiliar cuisine:5 | acquired taste:4 | fear foods:6 | anxiety-inducing food:6 | intimidating dishes:5 | foreign delicacies:4 | strange food:4 | exotic ingredients:4 | bizarre foods:5 | insects as food:4 | offal:4 | divisive foods:3
+comfort food	health and dietary philosophy	diet food:6 | health food:5 | clean eating:5 | rabbit food:5 | austere fare:5 | spartan diet:5 | restriction food:4 | low-calorie food:4 | bland diet:4 | hospital food:4 | prison food:3 | deprivation food:5 | subsistence rations:4 | juice cleanse:5 | detox food:4
+comfort food	culinary style and presentation	nouvelle cuisine:7 | haute cuisine:6 | fine dining:6 | molecular gastronomy:6 | avant-garde cuisine:6 | gourmet food:5 | fusion cuisine:5 | deconstructed dishes:5 | tasting menu:5 | chef's table cuisine:5 | experimental cuisine:5 | modernist cuisine:5 | artisanal small plates:4 | Michelin-starred food:4 | pretentious food:4
+comfort food	emotional/psychological function	unfamiliar food:5 | challenging food:5 | exotic cuisine:4 | acquired taste:4 | adventurous eating:4 | fear foods:4 | strange delicacies:4 | intimidating cuisine:4 | food that pushes boundaries:3 | novelty food:3
+comfort food	health and dietary intent	health food:5 | diet food:5 | clean eating:5 | rabbit food:4 | spa cuisine:4 | detox food:4 | wellness food:4 | superfood:3 | light fare:3 | diet cuisine:3
+road trip	purpose and routine	commute:6 | daily commute:7 | morning commute:6 | work commute:6 | school run:5 | errand:5 | routine drive:5 | daily grind:4 | rat race:3
+road trip	mode of travel	flight:5 | air travel:5 | train journey:4 | cruise:4 | bus ride:3 | rail trip:3
+road trip	movement vs. stillness	staycation:6 | staying home:5 | staying put:5 | homebound:4 | sedentary:3
+road trip	journey purpose and character	commute:6 | daily commute:7 | morning commute:6 | work commute:6 | routine drive:5 | errand run:5 | school run:4 | business travel:4 | mandatory travel:4 | daily grind:4 | rat race:3
+road trip	travel mode	flight:5 | plane trip:5 | air travel:5 | cruise:4 | train journey:4 | ocean voyage:4 | bus tour:3 | guided tour:3
+road trip	mobility vs. stasis	staycation:6 | staying home:5 | staying put:5 | hunkering down:4 | homebound:4 | couch potato:3 | armchair travel:3 | sedentary lifestyle:3
+rain check	ACCEPTANCE/REJECTION OF INVITATION	outright rejection:6 | flat refusal:6 | hard no:6 | definite yes:6 | enthusiastic acceptance:6 | immediate acceptance:7 | firm decline:5 | categorical refusal:5 | I'm in:5 | count me in:5 | absolute no:5 | final rejection:5 | never:4 | no way:4
+rain check	TEMPORAL COMMITMENT	right now:6 | on the spot:6 | immediately:6 | this instant:5 | here and now:5 | at once:5 | without delay:5 | straightaway:5 | no time like the present:4 | seize the moment:4 | now or never:5 | strike while the iron is hot:4
+rain check	FINALITY OF RESPONSE	final answer:6 | definitive response:5 | done deal:5 | settled:5 | it's a date:5 | locked in:5 | committed:4 | firm commitment:5 | binding agreement:4 | no turning back:4 | point of no return:4 | carved in stone:4 | signed and sealed:4
+rain check	COMMITMENT TO PRESENT ACTION	yes:7 | acceptance:7 | I'm in:6 | count me in:6 | immediate acceptance:6 | let's do it:6 | I'll be there:6 | sure thing:5 | absolutely:5 | right now:5 | on the spot:5 | without delay:4 | instant commitment:4 | seize the moment:4 | carpe diem:3
+rain check	DEFINITIVENESS OF RESPONSE	hard no:6 | flat refusal:6 | outright rejection:6 | never:5 | firm decline:5 | no way:5 | not a chance:5 | categorical rejection:5 | final answer:4 | no thank you:4 | definite yes:4 | absolute commitment:4 | unconditional acceptance:4 | take it or leave it:3
+ice cream	TEMPERATURE OF FOOD	hot soup:5 | hot coffee:4 | hot chocolate:5 | warm pie:4 | hot fudge:3 | flaming dessert:4 | baked Alaska:2 | steaming porridge:4 | hot toddy:3 | mulled wine:3 | freshly baked cookies:3
+ice cream	DIETARY COMPOSITION	vegetables:4 | salad:4 | kale:4 | celery:4 | health food:5 | diet food:4 | rice cakes:4 | raw vegetables:4 | plain water:3 | tofu:3
+ice cream	frozen dessert type	sorbet:4 | Italian ice:4 | granita:4 | shaved ice:4 | popsicle:3 | frozen fruit bar:3 | water ice:4 | snow cone:4 | sorbetto:4 | ices:4 | fruit ice:4
+ice cream	temperature/thermal state	hot soup:5 | hot chocolate:5 | warm pie:4 | hot fudge:4 | steaming coffee:4 | hot cocoa:5 | mulled wine:4 | hot toddy:4 | warm pudding:4 | flambé:3
+ice cream	indulgence/health	celery:4 | salad:4 | kale:4 | rice cake:4 | plain vegetables:4 | steamed broccoli:4 | raw carrots:3 | diet food:4 | health food:4 | plain oatmeal:3
+high school	educational level	elementary school:7 | primary school:7 | grade school:6 | kindergarten:6 | university:6 | preschool:5 | college:6 | nursery school:5 | graduate school:5 | grammar school:6 | junior school:5 | postgraduate:5 | infant school:5 | middle school:3 | junior high:3 | postgraduate education:4 | vocational school:2 | daycare:4 | trade school:2 | pre-K:5
+high school	life stage/maturity	early childhood:5 | infancy:4 | adulthood:4 | kindergarten:5 | preschool:5 | graduate school:4 | retirement:3
+high school	position in educational sequence	elementary school:7 | primary school:7 | first grade:6 | kindergarten:6 | early childhood education:5 | foundational education:4
+post office	delivery method	courier service:5 | private courier:5 | FedEx:5 | UPS:5 | DHL:5 | express delivery:4 | same-day delivery:4 | on-demand delivery:4 | messenger service:4 | bike messenger:4 | hand delivery:3 | personal delivery:3 | Amazon delivery:4
+post office	communication medium	email:6 | electronic mail:6 | instant messaging:5 | text message:5 | digital communication:5 | online messaging:5 | telegraph:4 | fax:3 | video call:4 | social media:4 | the internet:4
+post office	institutional character	private enterprise:4 | commercial carrier:4 | for-profit delivery:4 | gig economy delivery:4 | Uber:3 | Instacart:3
+post office	delivery method/speed	courier service:5 | express delivery:5 | overnight shipping:5 | same-day delivery:6 | instant delivery:6 | FedEx:5 | UPS:5 | DHL:5 | messenger service:5 | bike courier:4 | rush delivery:5
+post office	institutional nature	private courier:5 | commercial carrier:5 | FedEx:5 | UPS:5 | DHL:5 | Amazon Logistics:4 | private mail service:5
+post office	communication method	email:6 | electronic mail:6 | text messaging:5 | instant messaging:5 | digital communication:5 | telecommunications:4 | fax machine:3 | telegraph:3 | telephone:4
+living room	domestic space function	bedroom:6 | bathroom:5 | kitchen:4 | utility room:4 | laundry room:4 | garage:4 | closet:4 | attic:3 | basement:3 | mudroom:3 | pantry:3 | hallway:3 | storage room:3
+living room	interior vs. exterior domestic space	backyard:5 | patio:5 | garden:5 | porch:4 | deck:4 | front yard:4 | driveway:3 | balcony:3 | outdoor space:5
+living room	formality of social space	formal living room:4 | parlor:4 | drawing room:4 | sitting room:3 | den:3 | family room:2 | rec room:2
+living room	public vs. private space	bedroom:5 | master bedroom:5 | bathroom:5 | en suite:5 | private quarters:5 | boudoir:4 | walk-in closet:4 | dressing room:4 | nursery:3
+living room	interior vs. exterior	backyard:5 | front yard:5 | patio:4 | deck:4 | porch:4 | garden:4 | terrace:4 | balcony:4 | courtyard:4 | outdoor living space:3 | veranda:4
+thank you	receiving vs. giving	you're welcome:7 | my pleasure:6 | don't mention it:6 | no problem:5 | anytime:4 | happy to help:4 | it was nothing:5 | not at all:5 | think nothing of it:5 | de nada:5 | of course:4 | de rien:4 | glad to help:4 | bitte:4 | prego:4
+thank you	APPRECIATION VS. DEMAND	give me:6 | I demand:6 | I insist:5 | hand it over:5 | now:4 | do it:4 | I expect:4 | you owe me:5 | gimme:5 | I require:4 | you must:4 | order:3 | command:3
+thank you	politeness vs. demand	give me:5 | I demand:6 | hand it over:5 | now:4 | do it:4 | I insist:4 | gimme:5 | pay up:4 | cough it up:4 | entitlement:3 | demanding:3
