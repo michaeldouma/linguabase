@@ -16,7 +16,7 @@ For each word, short labels for its senses. A sense here is a context the word i
 
 ## Examples
 
-- `bank`: `finance | newspaper | pile | pool | riverbank | storage | tilt`
+- `bridge`: `anatomy | cards | computing | connection | dental | music | nautical | structure`
 - `elephant`: `anatomy | behavior | circus | heraldry | ivory | megafauna | size | symbolism | wildlife`
 
 [`sense_associations`](../sense_associations/README.md) has the related words for each sense. In 99% of its rows the `sense` is one of the labels listed here for the same word.

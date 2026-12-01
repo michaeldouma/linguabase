@@ -1,6 +1,6 @@
 # Definitions
 
-One paragraph per term, 45 to 65 words, covering its senses in plain prose. Written to be read on screen, as an explanation or a hint.
+One paragraph per term, about 55 words, covering its senses in plain prose. Written to be read on screen, as an explanation or a hint.
 
 | File | Rows | Parquet | TSV.gz |
 |---|--:|--:|--:|
