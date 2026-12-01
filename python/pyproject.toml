@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linguabase"
+version = "1.1.0"
+description = "Look up English words in Linguabase: related words, opposites, senses, definitions, clues and familiarity."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "CC0-1.0"
+authors = [{ name = "Michael Douma", email = "linguabase@idea.org" }]
+keywords = ["thesaurus", "english", "word associations", "antonyms", "word games", "lexicon"]
+dependencies = ["duckdb>=1.0", "certifi"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Linguistic",
+  "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://www.linguabase.org"
+Repository = "https://github.com/michaeldouma/linguabase"
+Data = "https://doi.org/10.5281/zenodo.20788427"
+
+[project.scripts]
+linguabase = "linguabase.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -4,7 +4,14 @@ Linguabase is a dataset of how English words and phrases relate: which are assoc
 
 [IDEA.org](https://idea.org), a nonprofit, built it to make word games; the daily puzzle In Other Words runs on it.
 
-This repository holds a sample of each table, a guide to each table, and example scripts (in `scripts/`). The full data is on [Hugging Face](https://huggingface.co/datasets/linguabase/linguabase), [Zenodo](https://doi.org/10.5281/zenodo.20788427) and [Kaggle](https://www.kaggle.com/datasets/linguabase/linguabase). To report an error in the data, open an issue here.
+This repository holds a one-file thesaurus cut from the data, packages for Python and JavaScript, a sample and a guide for each table, and example scripts (in `scripts/`). The full data is on [Hugging Face](https://huggingface.co/datasets/linguabase/linguabase), [Zenodo](https://doi.org/10.5281/zenodo.20788427) and [Kaggle](https://www.kaggle.com/datasets/linguabase/linguabase). To report an error in the data, open an issue here.
+
+## Use it
+
+- **One file.** [`thesaurus/related-words.txt`](thesaurus/README.md): about 100,000 words and phrases, each with up to 30 related words, in the layout of the Moby thesaurus file. 32 MB.
+- **Python.** `pip install "git+https://github.com/michaeldouma/linguabase#subdirectory=python"`, then `linguabase.related("cold")`, `opposites`, `senses`, `definition`, `clues`, `familiarity`. It fetches each table on first use. [Guide](python/README.md).
+- **JavaScript.** A package with the one-file data inside it: `related('cold')`, `familiarity('cold')`. [Guide](js/README.md).
+- **Everything.** The 13 tables below, as Parquet and TSV, from the links above.
 
 ## Tables
 

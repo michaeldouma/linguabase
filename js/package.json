@@ -1,0 +1,20 @@
+{
+  "name": "linguabase",
+  "version": "1.1.0",
+  "description": "Related words and familiarity ranks for 100,000 English words and phrases, from Linguabase. Public domain.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": { "linguabase": "cli.js" },
+  "files": ["index.js", "index.d.ts", "cli.js", "data/"],
+  "scripts": {
+    "prepack": "node scripts/copy-data.js",
+    "test": "node test.js"
+  },
+  "keywords": ["thesaurus", "synonyms", "related words", "word associations", "english", "word games", "familiarity"],
+  "author": "Michael Douma",
+  "license": "CC0-1.0",
+  "homepage": "https://www.linguabase.org",
+  "repository": { "type": "git", "url": "git+https://github.com/michaeldouma/linguabase.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/michaeldouma/linguabase/issues" },
+  "engines": { "node": ">=14" }
+}
