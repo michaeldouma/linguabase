@@ -8,10 +8,10 @@ This repository holds a one-file thesaurus cut from the data, packages for Pytho
 
 ## Use it
 
-- **One file.** [`thesaurus/related-words.txt`](thesaurus/README.md): about 100,000 words and phrases, each with up to 30 related words, in the layout of the Moby thesaurus file. 32 MB.
-- **Python.** `pip install "git+https://github.com/michaeldouma/linguabase#subdirectory=python"`, then `linguabase.related("cold")`, `opposites`, `senses`, `definition`, `clues`, `familiarity`. It fetches each table on first use. [Guide](python/README.md).
-- **JavaScript.** A package with the one-file data inside it: `related('cold')`, `familiarity('cold')`. [Guide](js/README.md).
-- **Everything.** The 13 tables below, as Parquet and TSV, from the links above.
+- **One file.** [`thesaurus/related-words.txt`](thesaurus/README.md): about 100,000 words and phrases, each with up to 30 related words, in the layout of the Moby thesaurus file. 32 MB. Larger cuts are on the [release](https://github.com/michaeldouma/linguabase/releases/tag/v1.1.0).
+- **Python.** A package with that file inside it: `linguabase.related("cold")`. An option adds the full tables, fetched on first use. [Guide](python/README.md).
+- **JavaScript.** A package with that file inside it: `related('cold')`, `rank('cold')`. [Guide](js/README.md).
+- **Everything.** The 13 tables below, as Parquet and TSV, from the three hosts above.
 
 ## Tables
 

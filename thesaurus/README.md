@@ -10,6 +10,14 @@ It has 99,555 lines and 2,984,902 related words, in 32 MB. 57,933 of the headwor
 
 `familiarity.txt` gives each headword's familiarity rank: the word, a tab, the rank. 1 is the most familiar, and the file is in that order.
 
-Both files are cut from Linguabase 1.1. The headwords are the core words among the 100,000 most familiar terms, and the related words are the first 30 in each word's list in [`associations`](../associations/README.md). Words rated R or X in [`scores_labels`](../scores_labels/README.md) are left out, as headwords and as related words. The full tables have everything.
+Two larger cuts in the same layout are attached to the [release](https://github.com/michaeldouma/linguabase/releases/tag/v1.1.0):
+
+| File | Headwords | Related words each | Size |
+|---|--:|--:|--:|
+| `related-words.txt` | 99,555 | up to 30 | 32 MB |
+| `related-words-400k.txt.gz` | 397,130 | up to 30 | 47 MB |
+| `related-words-deep.txt.gz` | 99,555 | up to 100 | 29 MB |
+
+All are cut from Linguabase 1.1 by `make_thesaurus.py`. The headwords of the first are the core words among the 100,000 most familiar terms; the second has every core word. The related words come from each word's list in [`associations`](../associations/README.md). Words rated R or X in [`scores_labels`](../scores_labels/README.md) are left out, as headwords and as related words. The full tables have everything.
 
 Public domain (CC0).

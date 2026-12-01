@@ -14,10 +14,26 @@ function dataFile (name) {
   return path.join(__dirname, '..', 'thesaurus', name) // a checkout of the repository
 }
 
-function load () {
+// Reads a thesaurus file: a headword, then its related words, commas between; .txt or .txt.gz.
+function read (file) {
+  const raw = fs.readFileSync(file)
+  return (file.endsWith('.gz') ? require('zlib').gunzipSync(raw) : raw).toString('utf8')
+}
+
+// Use another thesaurus file for related(). Larger cuts are attached to the releases at
+// github.com/michaeldouma/linguabase. Call with no argument to go back to the one in the package.
+// Returns the number of headwords.
+function use (file) {
+  lists = null
+  reverse = null
+  load(file)
+  return lists.size
+}
+
+function load (file) {
   if (lists) return
   lists = new Map()
-  const text = fs.readFileSync(dataFile('related-words.txt'), 'utf8')
+  const text = read(file || dataFile('related-words.txt'))
   let start = 0
   while (start < text.length) {
     let end = text.indexOf('\n', start)
@@ -87,4 +103,4 @@ function words () {
   return Array.from(lists.keys())
 }
 
-module.exports = { related, search: related, reverseSearch, familiarity, has, words }
+module.exports = { related, search: related, reverseSearch, rank: familiarity, familiarity, has, words, load: use }

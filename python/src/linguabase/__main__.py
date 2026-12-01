@@ -6,13 +6,16 @@ import linguabase as lb
 USAGE = """usage: linguabase COMMAND WORD
 
 commands:
-  related      related words, strongest first
+  related      related words, strongest first (from the package; nothing is downloaded)
+  rank         familiarity rank, 1 is the most familiar (from the package)
   opposites    opposites by axis
   senses       the word's senses, with related words for each
   family       words that share its root
   define       a one-paragraph definition
   clues        clues by style
-  familiarity  score and rank
+  familiarity  score and rank, for any of the 2 million terms
+
+All but the first two fetch a table from Hugging Face the first time.
 """
 
 
@@ -24,6 +27,9 @@ def main(argv=None):
     command, word = argv[0], " ".join(argv[1:])
     if command == "related":
         print(", ".join(lb.related(word)))
+    elif command == "rank":
+        r = lb.rank(word)
+        print("not found" if r is None else r)
     elif command == "opposites":
         for axis, pairs in lb.opposites(word).items():
             print(f"{axis}: " + ", ".join(term for term, _ in pairs))

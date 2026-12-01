@@ -5,18 +5,21 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "linguabase"
 version = "1.1.0"
-description = "Look up English words in Linguabase: related words, opposites, senses, definitions, clues and familiarity."
+description = "A thesaurus of 100,000 English words and phrases, with the larger Linguabase tables a call away. Public domain."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "CC0-1.0"
 authors = [{ name = "Michael Douma", email = "linguabase@idea.org" }]
 keywords = ["thesaurus", "english", "word associations", "antonyms", "word games", "lexicon"]
-dependencies = ["duckdb>=1.0", "certifi"]
+dependencies = []
 classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Text Processing :: Linguistic",
   "Natural Language :: English",
 ]
+
+[project.optional-dependencies]
+tables = ["duckdb>=1.0", "certifi"]
 
 [project.urls]
 Homepage = "https://www.linguabase.org"
@@ -28,3 +31,6 @@ linguabase = "linguabase.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+linguabase = ["data/*.gz"]
