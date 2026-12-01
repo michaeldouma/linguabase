@@ -28,7 +28,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 DATA_VERSION = "1.1"
 
 # The Hugging Face revision of Linguabase 1.1, so every install reads the same data.
