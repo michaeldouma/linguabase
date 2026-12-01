@@ -3,7 +3,7 @@
 A thesaurus of about 100,000 English words and phrases, inside the package. There is no key, no service and no network call.
 
 ```sh
-npm install https://github.com/michaeldouma/linguabase/releases/download/v1.1.0/linguabase-1.1.0.tgz
+npm install linguabase
 ```
 
 ```js
@@ -16,11 +16,11 @@ lb.rank('cold')               // 517: its familiarity rank among all English ter
 lb.has('rain check')          // true
 ```
 
-After installing, from a terminal:
+From a terminal:
 
 ```sh
-./node_modules/.bin/linguabase related mad
-./node_modules/.bin/linguabase rank night sky
+npx linguabase related mad
+npx linguabase rank night sky
 ```
 
 `search` is another name for `related`, for code written against the `moby` package.

@@ -10,7 +10,7 @@ This repository holds a one-file thesaurus cut from the data, packages for Pytho
 
 - **One file.** [`thesaurus/related-words.txt`](thesaurus/README.md): about 100,000 words and phrases, each with up to 30 related words, in the layout of the Moby thesaurus file. 32 MB. Larger cuts are on the [release](https://github.com/michaeldouma/linguabase/releases/tag/v1.1.0).
 - **Python.** `pip install linguabase`, then `linguabase.related("cold")`. The file is inside the package; an option adds the full tables, fetched on first use. [Guide](python/README.md).
-- **JavaScript.** A package with that file inside it: `related('cold')`, `rank('cold')`. [Guide](js/README.md).
+- **JavaScript.** `npm install linguabase`, then `related('cold')`, `rank('cold')`. The file is inside the package. [Guide](js/README.md).
 - **Everything.** The 13 tables below, as Parquet and TSV, from the three hosts above.
 
 ## Tables
