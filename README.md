@@ -72,7 +72,7 @@ The paths are those of the full download.
 
 ## How it was made
 
-The first layers were built with classical methods, LDA and Word2Vec among them, and 2.3 million hours of NSF supercomputer time in 2013, from sources such as WordNet, Roget's Thesaurus, the NASA Thesaurus and Library of Congress classifications. A few years ago graduate students built thousands of related-word groups.
+The first layers were built with classical methods, topic models among them, and 2.3 million hours of NSF supercomputer time in 2013, from sources such as WordNet, Roget's Thesaurus, the NASA Thesaurus and Library of Congress classifications. A few years ago graduate students built thousands of related-word groups.
 
 Over the last two years, with a $295,000 grant from the U.S. National Science Foundation and $300,000 in credits from Microsoft, the work was extended to all of English using language models: more than 130 million calls, extensively post-processed and cross-referenced. The models generated much of the raw material and then checked, rated and ranked all of it.
 
